@@ -6,10 +6,13 @@ My personal portfolio, built with React and Vite. It brings together my projects
 
 ## Features
 
-- Responsive layout with a blue glass-and-grid theme
+- Responsive layout with an illustrated Toronto skyline
 - Animated hero, scroll reveals, and reduced-motion support
 - First-person descriptions of my work and projects
-- Current resume available from the hero and contact sections
+- GitHub links and interactive previews for Relay, Stock Strategy Dashboard, Snapshare, and ApplyIQ
+- Current resume available from the navigation and contact sections
+
+Project previews run locally in the browser with sample data. Messages, reactions, and job descriptions stay on the page and reset when you close the preview.
 
 ## Requirements
 
